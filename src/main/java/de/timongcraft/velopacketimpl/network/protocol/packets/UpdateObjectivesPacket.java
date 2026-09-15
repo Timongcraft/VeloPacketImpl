@@ -39,6 +39,7 @@ public class UpdateObjectivesPacket extends AbstractPacket {
                 .mapping(0x63, MINECRAFT_1_21_5, encodeOnly)
                 .mapping(0x68, MINECRAFT_1_21_9, encodeOnly)
                 .mapping(0x6A, MINECRAFT_26_1, encodeOnly)
+                .mapping(0x6C, MINECRAFT_26_3, encodeOnly)
                 .register();
     }
 

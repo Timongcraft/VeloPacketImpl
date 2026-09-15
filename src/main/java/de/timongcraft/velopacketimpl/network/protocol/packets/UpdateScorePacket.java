@@ -40,6 +40,7 @@ public class UpdateScorePacket extends AbstractPacket {
                 .mapping(0x67, MINECRAFT_1_21_5, encodeOnly)
                 .mapping(0x6C, MINECRAFT_1_21_9, encodeOnly)
                 .mapping(0x6E, MINECRAFT_26_1, encodeOnly)
+                .mapping(0x70, MINECRAFT_26_3, encodeOnly)
                 .register();
     }
 
