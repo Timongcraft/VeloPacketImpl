@@ -18,9 +18,12 @@ import static com.velocitypowered.api.network.ProtocolVersion.*;
 
 /**
  * (latest) Resource Id: 'minecraft:system_chat'
+ *
+ * @deprecated Velocity already has {@link com.velocitypowered.proxy.protocol.packet.chat.SystemChatPacket}
  */
 @SuppressWarnings("unused")
 @Since(MINECRAFT_1_19)
+@Deprecated(forRemoval = true, since = "3.5.0")
 public class SystemChatMessagePacket extends AbstractPacket {
 
     public static void register(boolean encodeOnly) {
@@ -40,6 +43,7 @@ public class SystemChatMessagePacket extends AbstractPacket {
                 .mapping(0x77, MINECRAFT_1_21_9, encodeOnly)
                 .mapping(0x79, MINECRAFT_26_1, encodeOnly)
                 .mapping(0x7C, MINECRAFT_26_3, encodeOnly)
+                .mapping(0x7D, MINECRAFT_26_4, encodeOnly)
                 .register();
     }
 

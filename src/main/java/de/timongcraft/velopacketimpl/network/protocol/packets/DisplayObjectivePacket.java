@@ -32,6 +32,7 @@ public class DisplayObjectivePacket extends AbstractPacket {
                 .mapping(0x60, MINECRAFT_1_21_9, encodeOnly)
                 .mapping(0x62, MINECRAFT_26_1, encodeOnly)
                 .mapping(0x64, MINECRAFT_26_3, encodeOnly)
+                .mapping(0x65, MINECRAFT_26_4, encodeOnly)
                 .register();
     }
 

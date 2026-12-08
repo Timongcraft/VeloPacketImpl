@@ -33,6 +33,7 @@ public class TimeUpdatePacket extends AbstractPacket {
                 .mapping(0x6F, MINECRAFT_1_21_9, MINECRAFT_1_21_11, encodeOnly)
                 //.mapping(0x71, MINECRAFT_26_1, encodeOnly)
                 //.mapping(0x73, MINECRAFT_26_3, encodeOnly)
+                //.mapping(0x74, MINECRAFT_26_4, encodeOnly)
                 .register();
     }
 

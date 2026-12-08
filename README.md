@@ -1,6 +1,6 @@
 # VeloPacketImpl
 
-Packet implementations for Velocity (1.18.2-26.2)
+Packet implementations for Velocity (1.18.2-26.4)
 
 ## Getting started
 [![VeloPacketImpl](https://repo.skyblocksquad.de/api/badge/latest/repo/de/timongcraft/VeloPacketImpl?name=Version&filter=none:SNAPSHOT)](https://repo.skyblocksquad.de/#/repo/de/timongcraft/VeloPacketImpl)

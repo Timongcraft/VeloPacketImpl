@@ -31,6 +31,7 @@ public class ResetScorePacket extends AbstractPacket {
                 .mapping(0x4D, MINECRAFT_1_21_9, encodeOnly)
                 .mapping(0x4F, MINECRAFT_26_1, encodeOnly)
                 .mapping(0x50, MINECRAFT_26_3, encodeOnly)
+                .mapping(0x51, MINECRAFT_26_4, encodeOnly)
                 .register();
     }
 

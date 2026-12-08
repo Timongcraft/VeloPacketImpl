@@ -38,6 +38,7 @@ public class SynchronizePlayerPositionPacket extends AbstractPacket {
                 .mapping(0x46, MINECRAFT_1_21_9, encodeOnly)
                 .mapping(0x48, MINECRAFT_26_1, encodeOnly)
                 .mapping(0x49, MINECRAFT_26_3, encodeOnly)
+                .mapping(0x4A, MINECRAFT_26_4, encodeOnly)
                 .register();
     }
 
